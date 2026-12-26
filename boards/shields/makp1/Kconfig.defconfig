@@ -1,0 +1,6 @@
+if SHIELD_MAKP1
+
+config ZMK_KEYBOARD_NAME
+    default "makp1"
+
+endif # SHIELD_MAKP1
