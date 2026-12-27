@@ -15,7 +15,7 @@
         
         abc_layer {
             bindings = <
-                &kp A &kp &kp studio_unlock &bootloader
+                &kp A &kp &kp studio_unlock &kp bootloader
                 &kp C &bt BT_CLR &trans
             >;
         };
