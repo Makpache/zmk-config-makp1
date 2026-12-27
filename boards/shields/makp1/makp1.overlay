@@ -1,5 +1,4 @@
 #include <dt-bindings/zmk/matrix_transform.h>
-
 #include "makp1-layouts.dtsi"
 
 / {
@@ -9,7 +8,7 @@
 
     kscan: kscan {
         compatible = "zmk,kscan-gpio-matrix";
-        diode-direction = "row2col";
+        diode-direction = "col2row";
         wakeup-source;
 
         col-gpios
@@ -26,12 +25,12 @@
 
     default_transform: default_transform {
         compatible = "zmk,matrix-transform";
-        columns = <2>;
-        rows = <3>;
+        columns = <3>;
+        rows = <2>;
 
         map = <
-            RC(0, 0) RC(1, 0) RC(2, 0)
-            RC(0, 1) RC(1, 1) RC(2, 1)
+            RC(0, 0) RC(0, 1) RC(0, 2)
+            RC(1, 0) RC(1, 1) RC(1, 2)
         >;
     };
 };
