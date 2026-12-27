@@ -11,11 +11,12 @@
                 &kp N4 &kp N5 &mo 1
             >;
         };
+        
         abc_layer {
             bindings = <
-                &kp a &kp b &bootloader
-                &kp c &kp d &trans
+                &kp A &kp B &bootloader
+                &kp C &kp D &trans
             >;
-        }
+        };
     };
 };
