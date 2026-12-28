@@ -7,6 +7,7 @@
         compatible = "zmk,keymap";
 
         default_layer {
+            display-name = "Media";
             bindings = <
                 &kp C_VOLUME_UP &kp C_PREVIOUS &kp C_NEXT
                 &kp C_VOLUME_DOWN &kp C_PLAY_PAUSE &mo 1
@@ -14,10 +15,19 @@
         };
         
         abc_layer {
+            display-name = "ABC";
             bindings = <
                 &kp A &studio_unlock &bootloader
                 &kp C &bt BT_CLR &trans
             >;
+        };
+
+        extra_1 {
+            status = "reserved";
+        };
+
+        extra_2 {
+            status = "reserved";
         };
     };
 };
