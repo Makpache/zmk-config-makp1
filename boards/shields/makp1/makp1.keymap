@@ -17,8 +17,8 @@
         abc_layer {
             display-name = "ABC";
             bindings = <
-                &kp A &studio_unlock &bootloader
-                &kp C &bt BT_CLR &trans
+                &bt BT_SEL 0 &studio_unlock &bootloader
+                &bt BT_SEL 1 &bt BT_CLR &trans
             >;
         };
 
